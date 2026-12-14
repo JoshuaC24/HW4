@@ -1,0 +1,109 @@
+Testing Cars:
+Car compareTo() invoked
+
+Vehicle 1: Car [Power Source: GASOLINE, Engine Size: 4]
+Vehicle 2: Car [Power Source: GASOLINE, Engine Size: 4]
+equals(): true
+compareTo(): 0
+Vehicle 1 hashCode(): 29916
+Vehicle 2 hashCode(): 29916
+Consistent: true
+Car compareTo() invoked
+
+Vehicle 1: Car [Power Source: GASOLINE, Engine Size: 4]
+Vehicle 2: Car [Power Source: FUELOIL, Engine Size: 4]
+equals(): false
+compareTo(): -2
+Vehicle 1 hashCode(): 29916
+Vehicle 2 hashCode(): 29918
+Consistent: true
+Car compareTo() invoked
+
+Vehicle 1: Car [Power Source: GASOLINE, Engine Size: 4]
+Vehicle 2: Car [Power Source: GASOLINE, Engine Size: 5]
+equals(): false
+compareTo(): -1
+Vehicle 1 hashCode(): 29916
+Vehicle 2 hashCode(): 29947
+Consistent: true
+
+Testing Boats:
+Boat compareTo() invoked
+
+Vehicle 1: Boat [Power Source: GASOLINE, Boat Length: 100]
+Vehicle 2: Boat [Power Source: GASOLINE, Boat Length: 100]
+equals(): true
+compareTo(): 0
+Vehicle 1 hashCode(): 32892
+Vehicle 2 hashCode(): 32892
+Consistent: true
+Boat compareTo() invoked
+
+Vehicle 1: Boat [Power Source: GASOLINE, Boat Length: 100]
+Vehicle 2: Boat [Power Source: FUELOIL, Boat Length: 100]
+equals(): false
+compareTo(): -2
+Vehicle 1 hashCode(): 32892
+Vehicle 2 hashCode(): 32894
+Consistent: true
+Boat compareTo() invoked
+
+Vehicle 1: Boat [Power Source: GASOLINE, Boat Length: 100]
+Vehicle 2: Boat [Power Source: GASOLINE, Boat Length: 110]
+equals(): false
+compareTo(): -1
+Vehicle 1 hashCode(): 32892
+Vehicle 2 hashCode(): 33202
+Consistent: true
+
+Testing Airplanes:
+Airplane compareTo() invoked
+
+Vehicle 1: Airplane power source: GASOLINE
+Vehicle 2: Airplane power source: GASOLINE
+equals(): true
+compareTo(): 0
+Vehicle 1 hashCode(): 962
+Vehicle 2 hashCode(): 962
+Consistent: true
+Airplane compareTo() invoked
+
+Vehicle 1: Airplane power source: GASOLINE
+Vehicle 2: Airplane power source: ELECTRICITY
+equals(): false
+compareTo(): 1
+Vehicle 1 hashCode(): 962
+Vehicle 2 hashCode(): 961
+Consistent: true
+Airplane compareTo() invoked
+Airplane compareTo() invoked
+Airplane compareTo() invoked
+Airplane compareTo() invoked
+Airplane compareTo() invoked
+Airplane compareTo() invoked
+
+Cars ascending:
+Number of vehicles: 0
+
+Boats ascending:
+Number of vehicles: 0
+
+Airplanes ascending:
+Airplane power source: ELECTRICITY
+Airplane power source: GASOLINE
+Airplane power source: DEISEL
+Airplane power source: FUELOIL
+Number of vehicles: 4
+
+Cars descending by engine size:
+Number of vehicles: 0
+
+Boats descending by length:
+Number of vehicles: 0
+
+Airplanes descending by power source:
+Airplane power source: FUELOIL
+Airplane power source: DEISEL
+Airplane power source: GASOLINE
+Airplane power source: ELECTRICITY
+Number of vehicles: 4
